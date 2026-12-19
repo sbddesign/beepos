@@ -18,7 +18,7 @@
     "@noble/hashes": "^2.4.0",
     "@scure/base": "^2.4.0",
     "@scure/bip39": "^2.4.0",
-    "@upstash/redis": "^1.41.0",
+    "@upstash/redis": "^1.41.1",
     "next": "^16.4.6",
     "qrcode": "^1.5.4",
     "react": "^19.3.1",
